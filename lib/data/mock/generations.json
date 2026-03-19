@@ -1,0 +1,63 @@
+[
+  {"id": "g1", "model_id": "m1", "name": "XV70 (2017–2024)", "slug": "xv70", "year_from": 2017, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g2", "model_id": "m1", "name": "XV75 (2024–н.в.)", "slug": "xv75", "year_from": 2024, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g3", "model_id": "m2", "name": "XA50 (2018–2024)", "slug": "xa50", "year_from": 2018, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g4", "model_id": "m2", "name": "XA55 (2024–н.в.)", "slug": "xa55", "year_from": 2024, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g5", "model_id": "m3", "name": "E210 (2018–2023)", "slug": "e210", "year_from": 2018, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g6", "model_id": "m4", "name": "IV (2017–2023)", "slug": "rio-iv", "year_from": 2017, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g7", "model_id": "m4", "name": "IV рестайлинг (2020–2023)", "slug": "rio-iv-fl", "year_from": 2020, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g8", "model_id": "m5", "name": "V (2021–н.в.)", "slug": "sportage-v", "year_from": 2021, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g9", "model_id": "m6", "name": "III (2018–2024)", "slug": "ceed-iii", "year_from": 2018, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g10", "model_id": "m7", "name": "DL3 (2020–н.в.)", "slug": "k5-dl3", "year_from": 2020, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g11", "model_id": "m8", "name": "II (2017–2023)", "slug": "solaris-ii", "year_from": 2017, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g12", "model_id": "m9", "name": "NX4 (2021–н.в.)", "slug": "tucson-nx4", "year_from": 2021, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g13", "model_id": "m10", "name": "II (2021–н.в.)", "slug": "creta-ii", "year_from": 2021, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g14", "model_id": "m11", "name": "TM (2018–2024)", "slug": "santa-fe-tm", "year_from": 2018, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g15", "model_id": "m12", "name": "VI (2020–н.в.)", "slug": "polo-vi", "year_from": 2020, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g16", "model_id": "m13", "name": "II (2016–2024)", "slug": "tiguan-ii", "year_from": 2016, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g17", "model_id": "m13", "name": "III (2024–н.в.)", "slug": "tiguan-iii", "year_from": 2024, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g18", "model_id": "m14", "name": "VIII (2019–н.в.)", "slug": "golf-viii", "year_from": 2019, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g19", "model_id": "m15", "name": "A8 (2020–н.в.)", "slug": "octavia-a8", "year_from": 2020, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g20", "model_id": "m16", "name": "NH (2020–н.в.)", "slug": "rapid-nh", "year_from": 2020, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g21", "model_id": "m17", "name": "I рестайлинг (2021–н.в.)", "slug": "kodiaq-i-fl", "year_from": 2021, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g22", "model_id": "m18", "name": "G20 (2018–2024)", "slug": "3-series-g20", "year_from": 2018, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g23", "model_id": "m18", "name": "G20 LCI (2022–н.в.)", "slug": "3-series-g20-lci", "year_from": 2022, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g24", "model_id": "m19", "name": "G30 (2016–2023)", "slug": "5-series-g30", "year_from": 2016, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g25", "model_id": "m19", "name": "G60 (2023–н.в.)", "slug": "5-series-g60", "year_from": 2023, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g26", "model_id": "m20", "name": "G01 (2017–2024)", "slug": "x3-g01", "year_from": 2017, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g27", "model_id": "m21", "name": "G05 (2018–н.в.)", "slug": "x5-g05", "year_from": 2018, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g28", "model_id": "m22", "name": "W206 (2021–н.в.)", "slug": "c-class-w206", "year_from": 2021, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g29", "model_id": "m23", "name": "W213 (2016–2024)", "slug": "e-class-w213", "year_from": 2016, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g30", "model_id": "m23", "name": "W214 (2024–н.в.)", "slug": "e-class-w214", "year_from": 2024, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g31", "model_id": "m24", "name": "X253 (2019–н.в.)", "slug": "glc-x253", "year_from": 2019, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g32", "model_id": "m25", "name": "KF (2017–2024)", "slug": "cx5-kf", "year_from": 2017, "year_to": 2024, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "g33", "model_id": "m25", "name": "KF рестайлинг (2022–н.в.)", "slug": "cx5-kf-fl", "year_from": 2022, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g34", "model_id": "m26", "name": "BP (2019–н.в.)", "slug": "mazda3-bp", "year_from": 2019, "year_to": null, "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "g35", "model_id": "m27", "name": "GJ рестайлинг (2018–2023)", "slug": "mazda6-gj-fl", "year_from": 2018, "year_to": 2023, "created_at": "2024-01-01T00:00:00Z"}
+]

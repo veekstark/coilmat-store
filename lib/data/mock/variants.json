@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "v1",
+    "product_id": "p1",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-toyota-camry-xv70-black-front",
+    "stock_quantity": 29,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v2",
+    "product_id": "p1",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-toyota-camry-xv70-black-rear",
+    "stock_quantity": 21,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v3",
+    "product_id": "p1",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-toyota-camry-xv70-black-full",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v4",
+    "product_id": "p1",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-toyota-camry-xv70-black-trunk",
+    "stock_quantity": 46,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v5",
+    "product_id": "p2",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-toyota-camry-xv75-black-front",
+    "stock_quantity": 39,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v6",
+    "product_id": "p2",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-toyota-camry-xv75-black-rear",
+    "stock_quantity": 26,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v7",
+    "product_id": "p2",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-toyota-camry-xv75-black-full",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v8",
+    "product_id": "p2",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-toyota-camry-xv75-black-trunk",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v9",
+    "product_id": "p3",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-toyota-rav4-xa50-black-front",
+    "stock_quantity": 22,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v10",
+    "product_id": "p3",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-toyota-rav4-xa50-black-rear",
+    "stock_quantity": 17,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v11",
+    "product_id": "p3",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-toyota-rav4-xa50-black-full",
+    "stock_quantity": 19,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v12",
+    "product_id": "p3",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-toyota-rav4-xa50-black-trunk",
+    "stock_quantity": 33,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v13",
+    "product_id": "p4",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-toyota-rav4-xa55-black-front",
+    "stock_quantity": 24,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v14",
+    "product_id": "p4",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-toyota-rav4-xa55-black-rear",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v15",
+    "product_id": "p4",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-toyota-rav4-xa55-black-full",
+    "stock_quantity": 42,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v16",
+    "product_id": "p4",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-toyota-rav4-xa55-black-trunk",
+    "stock_quantity": 49,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v17",
+    "product_id": "p5",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1710,
+    "sku": "CM-toyota-corolla-e210-black-front",
+    "stock_quantity": 20,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v18",
+    "product_id": "p5",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1330,
+    "sku": "CM-toyota-corolla-e210-black-rear",
+    "stock_quantity": 15,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v19",
+    "product_id": "p5",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3800,
+    "sku": "CM-toyota-corolla-e210-black-full",
+    "stock_quantity": 37,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v20",
+    "product_id": "p5",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1330,
+    "sku": "CM-toyota-corolla-e210-black-trunk",
+    "stock_quantity": 31,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v21",
+    "product_id": "p6",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1575,
+    "sku": "CM-kia-rio-rio-iv-black-front",
+    "stock_quantity": 15,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v22",
+    "product_id": "p6",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1225,
+    "sku": "CM-kia-rio-rio-iv-black-rear",
+    "stock_quantity": 38,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v23",
+    "product_id": "p6",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3500,
+    "sku": "CM-kia-rio-rio-iv-black-full",
+    "stock_quantity": 50,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v24",
+    "product_id": "p6",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1225,
+    "sku": "CM-kia-rio-rio-iv-black-trunk",
+    "stock_quantity": 20,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v25",
+    "product_id": "p7",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1575,
+    "sku": "CM-kia-rio-rio-iv-fl-black-front",
+    "stock_quantity": 17,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v26",
+    "product_id": "p7",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1225,
+    "sku": "CM-kia-rio-rio-iv-fl-black-rear",
+    "stock_quantity": 23,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v27",
+    "product_id": "p7",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3500,
+    "sku": "CM-kia-rio-rio-iv-fl-black-full",
+    "stock_quantity": 28,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v28",
+    "product_id": "p7",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1225,
+    "sku": "CM-kia-rio-rio-iv-fl-black-trunk",
+    "stock_quantity": 17,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v29",
+    "product_id": "p8",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-kia-sportage-sportage-v-black-front",
+    "stock_quantity": 19,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v30",
+    "product_id": "p8",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-kia-sportage-sportage-v-black-rear",
+    "stock_quantity": 48,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v31",
+    "product_id": "p8",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-kia-sportage-sportage-v-black-full",
+    "stock_quantity": 34,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v32",
+    "product_id": "p8",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-kia-sportage-sportage-v-black-trunk",
+    "stock_quantity": 38,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v33",
+    "product_id": "p9",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1710,
+    "sku": "CM-kia-ceed-ceed-iii-black-front",
+    "stock_quantity": 41,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v34",
+    "product_id": "p9",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1330,
+    "sku": "CM-kia-ceed-ceed-iii-black-rear",
+    "stock_quantity": 29,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v35",
+    "product_id": "p9",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3800,
+    "sku": "CM-kia-ceed-ceed-iii-black-full",
+    "stock_quantity": 25,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v36",
+    "product_id": "p9",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1330,
+    "sku": "CM-kia-ceed-ceed-iii-black-trunk",
+    "stock_quantity": 34,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v37",
+    "product_id": "p10",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-kia-k5-k5-dl3-black-front",
+    "stock_quantity": 33,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v38",
+    "product_id": "p10",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-kia-k5-k5-dl3-black-rear",
+    "stock_quantity": 36,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v39",
+    "product_id": "p10",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-kia-k5-k5-dl3-black-full",
+    "stock_quantity": 34,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v40",
+    "product_id": "p10",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-kia-k5-k5-dl3-black-trunk",
+    "stock_quantity": 50,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v41",
+    "product_id": "p11",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1575,
+    "sku": "CM-hyundai-solaris-solaris-ii-black-front",
+    "stock_quantity": 12,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v42",
+    "product_id": "p11",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1225,
+    "sku": "CM-hyundai-solaris-solaris-ii-black-rear",
+    "stock_quantity": 29,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v43",
+    "product_id": "p11",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3500,
+    "sku": "CM-hyundai-solaris-solaris-ii-black-full",
+    "stock_quantity": 25,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v44",
+    "product_id": "p11",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1225,
+    "sku": "CM-hyundai-solaris-solaris-ii-black-trunk",
+    "stock_quantity": 22,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v45",
+    "product_id": "p12",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-hyundai-tucson-tucson-nx4-black-front",
+    "stock_quantity": 40,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v46",
+    "product_id": "p12",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-hyundai-tucson-tucson-nx4-black-rear",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v47",
+    "product_id": "p12",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-hyundai-tucson-tucson-nx4-black-full",
+    "stock_quantity": 37,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v48",
+    "product_id": "p12",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-hyundai-tucson-tucson-nx4-black-trunk",
+    "stock_quantity": 43,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v49",
+    "product_id": "p13",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1890,
+    "sku": "CM-hyundai-creta-creta-ii-black-front",
+    "stock_quantity": 49,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v50",
+    "product_id": "p13",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1470,
+    "sku": "CM-hyundai-creta-creta-ii-black-rear",
+    "stock_quantity": 23,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v51",
+    "product_id": "p13",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4200,
+    "sku": "CM-hyundai-creta-creta-ii-black-full",
+    "stock_quantity": 13,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v52",
+    "product_id": "p13",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1470,
+    "sku": "CM-hyundai-creta-creta-ii-black-trunk",
+    "stock_quantity": 46,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v53",
+    "product_id": "p14",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2250,
+    "sku": "CM-hyundai-santa-fe-santa-fe-tm-black-front",
+    "stock_quantity": 11,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v54",
+    "product_id": "p14",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1750,
+    "sku": "CM-hyundai-santa-fe-santa-fe-tm-black-rear",
+    "stock_quantity": 14,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v55",
+    "product_id": "p14",
+    "color": "black",
+    "kit_type": "full",
+    "price": 5000,
+    "sku": "CM-hyundai-santa-fe-santa-fe-tm-black-full",
+    "stock_quantity": 38,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v56",
+    "product_id": "p14",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1750,
+    "sku": "CM-hyundai-santa-fe-santa-fe-tm-black-trunk",
+    "stock_quantity": 17,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v57",
+    "product_id": "p15",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1575,
+    "sku": "CM-volkswagen-polo-polo-vi-black-front",
+    "stock_quantity": 33,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v58",
+    "product_id": "p15",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1225,
+    "sku": "CM-volkswagen-polo-polo-vi-black-rear",
+    "stock_quantity": 46,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v59",
+    "product_id": "p15",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3500,
+    "sku": "CM-volkswagen-polo-polo-vi-black-full",
+    "stock_quantity": 19,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v60",
+    "product_id": "p15",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1225,
+    "sku": "CM-volkswagen-polo-polo-vi-black-trunk",
+    "stock_quantity": 26,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v61",
+    "product_id": "p16",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2160,
+    "sku": "CM-volkswagen-tiguan-tiguan-ii-black-front",
+    "stock_quantity": 32,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v62",
+    "product_id": "p16",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1680,
+    "sku": "CM-volkswagen-tiguan-tiguan-ii-black-rear",
+    "stock_quantity": 40,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v63",
+    "product_id": "p16",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4800,
+    "sku": "CM-volkswagen-tiguan-tiguan-ii-black-full",
+    "stock_quantity": 50,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v64",
+    "product_id": "p16",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1680,
+    "sku": "CM-volkswagen-tiguan-tiguan-ii-black-trunk",
+    "stock_quantity": 41,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v65",
+    "product_id": "p17",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2160,
+    "sku": "CM-volkswagen-tiguan-tiguan-iii-black-front",
+    "stock_quantity": 26,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v66",
+    "product_id": "p17",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1680,
+    "sku": "CM-volkswagen-tiguan-tiguan-iii-black-rear",
+    "stock_quantity": 28,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v67",
+    "product_id": "p17",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4800,
+    "sku": "CM-volkswagen-tiguan-tiguan-iii-black-full",
+    "stock_quantity": 29,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v68",
+    "product_id": "p17",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1680,
+    "sku": "CM-volkswagen-tiguan-tiguan-iii-black-trunk",
+    "stock_quantity": 38,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v69",
+    "product_id": "p18",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1890,
+    "sku": "CM-volkswagen-golf-golf-viii-black-front",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v70",
+    "product_id": "p18",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1470,
+    "sku": "CM-volkswagen-golf-golf-viii-black-rear",
+    "stock_quantity": 15,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v71",
+    "product_id": "p18",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4200,
+    "sku": "CM-volkswagen-golf-golf-viii-black-full",
+    "stock_quantity": 34,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v72",
+    "product_id": "p18",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1470,
+    "sku": "CM-volkswagen-golf-golf-viii-black-trunk",
+    "stock_quantity": 41,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v73",
+    "product_id": "p19",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1890,
+    "sku": "CM-skoda-octavia-octavia-a8-black-front",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v74",
+    "product_id": "p19",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1470,
+    "sku": "CM-skoda-octavia-octavia-a8-black-rear",
+    "stock_quantity": 40,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v75",
+    "product_id": "p19",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4200,
+    "sku": "CM-skoda-octavia-octavia-a8-black-full",
+    "stock_quantity": 16,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v76",
+    "product_id": "p19",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1470,
+    "sku": "CM-skoda-octavia-octavia-a8-black-trunk",
+    "stock_quantity": 33,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v77",
+    "product_id": "p20",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1710,
+    "sku": "CM-skoda-rapid-rapid-nh-black-front",
+    "stock_quantity": 11,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v78",
+    "product_id": "p20",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1330,
+    "sku": "CM-skoda-rapid-rapid-nh-black-rear",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v79",
+    "product_id": "p20",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3800,
+    "sku": "CM-skoda-rapid-rapid-nh-black-full",
+    "stock_quantity": 16,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v80",
+    "product_id": "p20",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1330,
+    "sku": "CM-skoda-rapid-rapid-nh-black-trunk",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v81",
+    "product_id": "p21",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2160,
+    "sku": "CM-skoda-kodiaq-kodiaq-i-fl-black-front",
+    "stock_quantity": 49,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v82",
+    "product_id": "p21",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1680,
+    "sku": "CM-skoda-kodiaq-kodiaq-i-fl-black-rear",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v83",
+    "product_id": "p21",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4800,
+    "sku": "CM-skoda-kodiaq-kodiaq-i-fl-black-full",
+    "stock_quantity": 22,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v84",
+    "product_id": "p21",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1680,
+    "sku": "CM-skoda-kodiaq-kodiaq-i-fl-black-trunk",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v85",
+    "product_id": "p22",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2475,
+    "sku": "CM-bmw-3-series-3-series-g20-black-front",
+    "stock_quantity": 39,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v86",
+    "product_id": "p22",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1925,
+    "sku": "CM-bmw-3-series-3-series-g20-black-rear",
+    "stock_quantity": 41,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v87",
+    "product_id": "p22",
+    "color": "black",
+    "kit_type": "full",
+    "price": 5500,
+    "sku": "CM-bmw-3-series-3-series-g20-black-full",
+    "stock_quantity": 43,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v88",
+    "product_id": "p22",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1925,
+    "sku": "CM-bmw-3-series-3-series-g20-black-trunk",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v89",
+    "product_id": "p23",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2475,
+    "sku": "CM-bmw-3-series-3-series-g20-lci-black-front",
+    "stock_quantity": 13,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v90",
+    "product_id": "p23",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1925,
+    "sku": "CM-bmw-3-series-3-series-g20-lci-black-rear",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v91",
+    "product_id": "p23",
+    "color": "black",
+    "kit_type": "full",
+    "price": 5500,
+    "sku": "CM-bmw-3-series-3-series-g20-lci-black-full",
+    "stock_quantity": 39,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v92",
+    "product_id": "p23",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1925,
+    "sku": "CM-bmw-3-series-3-series-g20-lci-black-trunk",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v93",
+    "product_id": "p24",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2700,
+    "sku": "CM-bmw-5-series-5-series-g30-black-front",
+    "stock_quantity": 19,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v94",
+    "product_id": "p24",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2100,
+    "sku": "CM-bmw-5-series-5-series-g30-black-rear",
+    "stock_quantity": 11,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v95",
+    "product_id": "p24",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6000,
+    "sku": "CM-bmw-5-series-5-series-g30-black-full",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v96",
+    "product_id": "p24",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2100,
+    "sku": "CM-bmw-5-series-5-series-g30-black-trunk",
+    "stock_quantity": 23,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v97",
+    "product_id": "p25",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2700,
+    "sku": "CM-bmw-5-series-5-series-g60-black-front",
+    "stock_quantity": 19,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v98",
+    "product_id": "p25",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2100,
+    "sku": "CM-bmw-5-series-5-series-g60-black-rear",
+    "stock_quantity": 32,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v99",
+    "product_id": "p25",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6000,
+    "sku": "CM-bmw-5-series-5-series-g60-black-full",
+    "stock_quantity": 32,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v100",
+    "product_id": "p25",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2100,
+    "sku": "CM-bmw-5-series-5-series-g60-black-trunk",
+    "stock_quantity": 25,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v101",
+    "product_id": "p26",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2610,
+    "sku": "CM-bmw-x3-x3-g01-black-front",
+    "stock_quantity": 20,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v102",
+    "product_id": "p26",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2030,
+    "sku": "CM-bmw-x3-x3-g01-black-rear",
+    "stock_quantity": 41,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v103",
+    "product_id": "p26",
+    "color": "black",
+    "kit_type": "full",
+    "price": 5800,
+    "sku": "CM-bmw-x3-x3-g01-black-full",
+    "stock_quantity": 21,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v104",
+    "product_id": "p26",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2030,
+    "sku": "CM-bmw-x3-x3-g01-black-trunk",
+    "stock_quantity": 32,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v105",
+    "product_id": "p27",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2925,
+    "sku": "CM-bmw-x5-x5-g05-black-front",
+    "stock_quantity": 22,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v106",
+    "product_id": "p27",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2275,
+    "sku": "CM-bmw-x5-x5-g05-black-rear",
+    "stock_quantity": 36,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v107",
+    "product_id": "p27",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6500,
+    "sku": "CM-bmw-x5-x5-g05-black-full",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v108",
+    "product_id": "p27",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2275,
+    "sku": "CM-bmw-x5-x5-g05-black-trunk",
+    "stock_quantity": 31,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v109",
+    "product_id": "p28",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2610,
+    "sku": "CM-mercedes-benz-c-class-c-class-w206-black-front",
+    "stock_quantity": 12,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v110",
+    "product_id": "p28",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2030,
+    "sku": "CM-mercedes-benz-c-class-c-class-w206-black-rear",
+    "stock_quantity": 12,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v111",
+    "product_id": "p28",
+    "color": "black",
+    "kit_type": "full",
+    "price": 5800,
+    "sku": "CM-mercedes-benz-c-class-c-class-w206-black-full",
+    "stock_quantity": 33,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v112",
+    "product_id": "p28",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2030,
+    "sku": "CM-mercedes-benz-c-class-c-class-w206-black-trunk",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v113",
+    "product_id": "p29",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2790,
+    "sku": "CM-mercedes-benz-e-class-e-class-w213-black-front",
+    "stock_quantity": 34,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v114",
+    "product_id": "p29",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2170,
+    "sku": "CM-mercedes-benz-e-class-e-class-w213-black-rear",
+    "stock_quantity": 46,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v115",
+    "product_id": "p29",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6200,
+    "sku": "CM-mercedes-benz-e-class-e-class-w213-black-full",
+    "stock_quantity": 22,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v116",
+    "product_id": "p29",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2170,
+    "sku": "CM-mercedes-benz-e-class-e-class-w213-black-trunk",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v117",
+    "product_id": "p30",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2790,
+    "sku": "CM-mercedes-benz-e-class-e-class-w214-black-front",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v118",
+    "product_id": "p30",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2170,
+    "sku": "CM-mercedes-benz-e-class-e-class-w214-black-rear",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v119",
+    "product_id": "p30",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6200,
+    "sku": "CM-mercedes-benz-e-class-e-class-w214-black-full",
+    "stock_quantity": 35,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v120",
+    "product_id": "p30",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2170,
+    "sku": "CM-mercedes-benz-e-class-e-class-w214-black-trunk",
+    "stock_quantity": 26,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v121",
+    "product_id": "p31",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2700,
+    "sku": "CM-mercedes-benz-glc-glc-x253-black-front",
+    "stock_quantity": 35,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v122",
+    "product_id": "p31",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 2100,
+    "sku": "CM-mercedes-benz-glc-glc-x253-black-rear",
+    "stock_quantity": 10,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v123",
+    "product_id": "p31",
+    "color": "black",
+    "kit_type": "full",
+    "price": 6000,
+    "sku": "CM-mercedes-benz-glc-glc-x253-black-full",
+    "stock_quantity": 31,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v124",
+    "product_id": "p31",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 2100,
+    "sku": "CM-mercedes-benz-glc-glc-x253-black-trunk",
+    "stock_quantity": 17,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v125",
+    "product_id": "p32",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-mazda-cx-5-cx5-kf-black-front",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v126",
+    "product_id": "p32",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-mazda-cx-5-cx5-kf-black-rear",
+    "stock_quantity": 40,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v127",
+    "product_id": "p32",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-mazda-cx-5-cx5-kf-black-full",
+    "stock_quantity": 23,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v128",
+    "product_id": "p32",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-mazda-cx-5-cx5-kf-black-trunk",
+    "stock_quantity": 20,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v129",
+    "product_id": "p33",
+    "color": "black",
+    "kit_type": "front",
+    "price": 2025,
+    "sku": "CM-mazda-cx-5-cx5-kf-fl-black-front",
+    "stock_quantity": 44,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v130",
+    "product_id": "p33",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1575,
+    "sku": "CM-mazda-cx-5-cx5-kf-fl-black-rear",
+    "stock_quantity": 49,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v131",
+    "product_id": "p33",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4500,
+    "sku": "CM-mazda-cx-5-cx5-kf-fl-black-full",
+    "stock_quantity": 30,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v132",
+    "product_id": "p33",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1575,
+    "sku": "CM-mazda-cx-5-cx5-kf-fl-black-trunk",
+    "stock_quantity": 27,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v133",
+    "product_id": "p34",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1710,
+    "sku": "CM-mazda-mazda-3-mazda3-bp-black-front",
+    "stock_quantity": 18,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v134",
+    "product_id": "p34",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1330,
+    "sku": "CM-mazda-mazda-3-mazda3-bp-black-rear",
+    "stock_quantity": 10,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v135",
+    "product_id": "p34",
+    "color": "black",
+    "kit_type": "full",
+    "price": 3800,
+    "sku": "CM-mazda-mazda-3-mazda3-bp-black-full",
+    "stock_quantity": 36,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v136",
+    "product_id": "p34",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1330,
+    "sku": "CM-mazda-mazda-3-mazda3-bp-black-trunk",
+    "stock_quantity": 42,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v137",
+    "product_id": "p35",
+    "color": "black",
+    "kit_type": "front",
+    "price": 1890,
+    "sku": "CM-mazda-mazda-6-mazda6-gj-fl-black-front",
+    "stock_quantity": 43,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v138",
+    "product_id": "p35",
+    "color": "black",
+    "kit_type": "rear",
+    "price": 1470,
+    "sku": "CM-mazda-mazda-6-mazda6-gj-fl-black-rear",
+    "stock_quantity": 44,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v139",
+    "product_id": "p35",
+    "color": "black",
+    "kit_type": "full",
+    "price": 4200,
+    "sku": "CM-mazda-mazda-6-mazda6-gj-fl-black-full",
+    "stock_quantity": 23,
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "v140",
+    "product_id": "p35",
+    "color": "black",
+    "kit_type": "trunk",
+    "price": 1470,
+    "sku": "CM-mazda-mazda-6-mazda6-gj-fl-black-trunk",
+    "stock_quantity": 40,
+    "created_at": "2024-01-15T00:00:00Z"
+  }
+]

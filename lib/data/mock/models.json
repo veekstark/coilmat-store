@@ -1,0 +1,36 @@
+[
+  {"id": "m1", "brand_id": "1", "name": "Camry", "slug": "camry", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m2", "brand_id": "1", "name": "RAV4", "slug": "rav4", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m3", "brand_id": "1", "name": "Corolla", "slug": "corolla", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m4", "brand_id": "2", "name": "Rio", "slug": "rio", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m5", "brand_id": "2", "name": "Sportage", "slug": "sportage", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m6", "brand_id": "2", "name": "Ceed", "slug": "ceed", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m7", "brand_id": "2", "name": "K5", "slug": "k5", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m8", "brand_id": "3", "name": "Solaris", "slug": "solaris", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m9", "brand_id": "3", "name": "Tucson", "slug": "tucson", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m10", "brand_id": "3", "name": "Creta", "slug": "creta", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m11", "brand_id": "3", "name": "Santa Fe", "slug": "santa-fe", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m12", "brand_id": "4", "name": "Polo", "slug": "polo", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m13", "brand_id": "4", "name": "Tiguan", "slug": "tiguan", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m14", "brand_id": "4", "name": "Golf", "slug": "golf", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m15", "brand_id": "5", "name": "Octavia", "slug": "octavia", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m16", "brand_id": "5", "name": "Rapid", "slug": "rapid", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m17", "brand_id": "5", "name": "Kodiaq", "slug": "kodiaq", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m18", "brand_id": "6", "name": "3 Series", "slug": "3-series", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m19", "brand_id": "6", "name": "5 Series", "slug": "5-series", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m20", "brand_id": "6", "name": "X3", "slug": "x3", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m21", "brand_id": "6", "name": "X5", "slug": "x5", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m22", "brand_id": "7", "name": "C-Class", "slug": "c-class", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m23", "brand_id": "7", "name": "E-Class", "slug": "e-class", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m24", "brand_id": "7", "name": "GLC", "slug": "glc", "created_at": "2024-01-01T00:00:00Z"},
+
+  {"id": "m25", "brand_id": "8", "name": "CX-5", "slug": "cx-5", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m26", "brand_id": "8", "name": "Mazda 3", "slug": "mazda-3", "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "m27", "brand_id": "8", "name": "Mazda 6", "slug": "mazda-6", "created_at": "2024-01-01T00:00:00Z"}
+]

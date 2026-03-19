@@ -1,0 +1,10 @@
+[
+  {"id": "1", "name": "Toyota", "slug": "toyota", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "2", "name": "Kia", "slug": "kia", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "3", "name": "Hyundai", "slug": "hyundai", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "4", "name": "Volkswagen", "slug": "volkswagen", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "5", "name": "Skoda", "slug": "skoda", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "6", "name": "BMW", "slug": "bmw", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "7", "name": "Mercedes-Benz", "slug": "mercedes-benz", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"},
+  {"id": "8", "name": "Mazda", "slug": "mazda", "logo_url": null, "created_at": "2024-01-01T00:00:00Z"}
+]
